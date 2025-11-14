@@ -1,0 +1,1001 @@
+review_id,user_id,product_id,rating,review_text,review_ts
+R40000,U2250,P1029,1,Battery life could be better.,2021-04-13
+R40001,U2455,P1038,5,Battery life could be better.,2022-06-01
+R40002,U2217,P1021,3,"Good value, would buy again.",2021-02-18
+R40003,U2277,P1017,5,Did not meet expectations.,2022-08-24
+R40004,U2182,P1026,5,Loved it! Highly recommend.,2023-07-04
+R40005,U2166,P1019,4,Loved it! Highly recommend.,2021-08-17
+R40006,U2182,P1046,3,Loved it! Highly recommend.,2023-12-25
+R40007,U2378,P1025,3,Excellent quality and fast shipping.,2021-12-25
+R40008,U2043,P1034,4,Decent product for the price.,2021-09-16
+R40009,U2372,P1009,5,"Perfect gift, very satisfied.",2023-06-02
+R40010,U2457,P1017,5,Battery life could be better.,2023-07-28
+R40011,U2352,P1039,2,Excellent quality and fast shipping.,2023-12-09
+R40012,U2291,P1029,3,Loved it! Highly recommend.,2021-06-06
+R40013,U2167,P1023,5,Loved it! Highly recommend.,2021-10-28
+R40014,U2311,P1046,5,Decent product for the price.,2023-02-22
+R40015,U2262,P1046,5,Decent product for the price.,2022-11-23
+R40016,U2474,P1040,3,"Good value, would buy again.",2023-05-16
+R40017,U2205,P1001,4,Did not meet expectations.,2022-06-11
+R40018,U2369,P1041,5,Decent product for the price.,2023-06-07
+R40019,U2494,P1007,5,Excellent quality and fast shipping.,2024-03-15
+R40020,U2133,P1019,4,Excellent quality and fast shipping.,2021-04-11
+R40021,U2191,P1036,1,"Perfect gift, very satisfied.",2022-03-17
+R40022,U2389,P1027,4,"Good value, would buy again.",2022-01-16
+R40023,U2141,P1032,3,Loved it! Highly recommend.,2023-03-28
+R40024,U2465,P1011,4,"Good value, would buy again.",2022-07-13
+R40025,U2002,P1026,5,Excellent quality and fast shipping.,2021-02-08
+R40026,U2400,P1026,4,Did not meet expectations.,2022-07-17
+R40027,U2136,P1029,5,Battery life could be better.,2021-07-18
+R40028,U2113,P1014,3,Loved it! Highly recommend.,2022-10-27
+R40029,U2113,P1004,5,"Good value, would buy again.",2023-08-02
+R40030,U2301,P1026,5,Battery life could be better.,2024-01-14
+R40031,U2199,P1030,2,Loved it! Highly recommend.,2022-12-04
+R40032,U2174,P1020,1,Battery life could be better.,2023-06-30
+R40033,U2077,P1029,4,"Perfect gift, very satisfied.",2022-03-08
+R40034,U2272,P1044,2,Did not meet expectations.,2023-03-10
+R40035,U2130,P1025,5,Loved it! Highly recommend.,2024-03-16
+R40036,U2495,P1005,5,"Perfect gift, very satisfied.",2024-02-24
+R40037,U2176,P1005,4,Excellent quality and fast shipping.,2023-12-21
+R40038,U2189,P1019,3,"Good value, would buy again.",2022-10-08
+R40039,U2231,P1043,4,"Perfect gift, very satisfied.",2021-03-02
+R40040,U2079,P1039,5,Did not meet expectations.,2022-12-22
+R40041,U2289,P1027,1,Color was different than pictured.,2021-02-17
+R40042,U2384,P1018,4,"Perfect gift, very satisfied.",2022-04-26
+R40043,U2192,P1034,4,Did not meet expectations.,2023-02-15
+R40044,U2310,P1007,4,Decent product for the price.,2023-03-22
+R40045,U2111,P1013,3,Decent product for the price.,2024-03-14
+R40046,U2148,P1011,5,Did not meet expectations.,2023-04-02
+R40047,U2281,P1026,2,Battery life could be better.,2022-03-22
+R40048,U2214,P1038,3,"Good value, would buy again.",2022-10-17
+R40049,U2394,P1023,5,Decent product for the price.,2022-10-13
+R40050,U2257,P1034,5,Color was different than pictured.,2022-04-07
+R40051,U2439,P1025,1,"Perfect gift, very satisfied.",2023-08-09
+R40052,U2146,P1028,3,Did not meet expectations.,2021-12-30
+R40053,U2204,P1018,3,Loved it! Highly recommend.,2023-12-27
+R40054,U2424,P1021,3,"Perfect gift, very satisfied.",2021-12-19
+R40055,U2349,P1006,3,Color was different than pictured.,2024-04-03
+R40056,U2334,P1026,2,Color was different than pictured.,2023-04-21
+R40057,U2096,P1040,4,Loved it! Highly recommend.,2022-04-05
+R40058,U2070,P1039,5,Decent product for the price.,2024-03-14
+R40059,U2374,P1026,4,Loved it! Highly recommend.,2022-10-28
+R40060,U2312,P1015,5,Did not meet expectations.,2024-03-11
+R40061,U2320,P1030,2,Decent product for the price.,2023-01-29
+R40062,U2011,P1047,5,Color was different than pictured.,2024-02-05
+R40063,U2261,P1012,5,Did not meet expectations.,2023-07-27
+R40064,U2188,P1046,5,Excellent quality and fast shipping.,2021-12-25
+R40065,U2241,P1045,5,Excellent quality and fast shipping.,2022-10-23
+R40066,U2067,P1018,5,Decent product for the price.,2021-03-05
+R40067,U2105,P1036,4,"Perfect gift, very satisfied.",2023-07-30
+R40068,U2125,P1043,3,"Perfect gift, very satisfied.",2022-05-11
+R40069,U2407,P1011,4,"Perfect gift, very satisfied.",2023-10-22
+R40070,U2328,P1007,5,Battery life could be better.,2021-11-23
+R40071,U2125,P1029,5,Decent product for the price.,2021-01-15
+R40072,U2383,P1002,4,Color was different than pictured.,2023-12-01
+R40073,U2240,P1024,2,Decent product for the price.,2023-05-05
+R40074,U2490,P1016,4,Decent product for the price.,2023-12-30
+R40075,U2365,P1001,5,"Perfect gift, very satisfied.",2023-09-12
+R40076,U2423,P1046,4,Loved it! Highly recommend.,2022-08-23
+R40077,U2415,P1025,4,Loved it! Highly recommend.,2023-01-15
+R40078,U2204,P1045,3,"Perfect gift, very satisfied.",2023-05-28
+R40079,U2403,P1007,4,Decent product for the price.,2021-10-26
+R40080,U2433,P1016,5,Decent product for the price.,2021-12-13
+R40081,U2187,P1026,5,Battery life could be better.,2021-10-18
+R40082,U2467,P1015,5,"Perfect gift, very satisfied.",2022-03-07
+R40083,U2135,P1006,4,Battery life could be better.,2021-06-01
+R40084,U2234,P1045,4,"Perfect gift, very satisfied.",2022-05-17
+R40085,U2387,P1016,3,Battery life could be better.,2022-08-28
+R40086,U2352,P1028,5,Battery life could be better.,2023-07-12
+R40087,U2358,P1016,4,"Good value, would buy again.",2021-03-15
+R40088,U2389,P1008,4,Did not meet expectations.,2023-12-05
+R40089,U2147,P1001,4,Excellent quality and fast shipping.,2023-01-30
+R40090,U2288,P1023,5,"Good value, would buy again.",2022-09-21
+R40091,U2483,P1045,2,Did not meet expectations.,2024-03-08
+R40092,U2324,P1019,5,"Perfect gift, very satisfied.",2023-06-20
+R40093,U2344,P1018,3,Did not meet expectations.,2021-09-21
+R40094,U2075,P1038,4,"Good value, would buy again.",2023-02-26
+R40095,U2131,P1040,1,Excellent quality and fast shipping.,2021-02-27
+R40096,U2435,P1013,3,"Good value, would buy again.",2021-10-31
+R40097,U2299,P1000,4,"Good value, would buy again.",2023-01-16
+R40098,U2369,P1032,2,Color was different than pictured.,2023-09-04
+R40099,U2316,P1010,4,Battery life could be better.,2021-11-16
+R40100,U2300,P1032,5,Battery life could be better.,2023-12-08
+R40101,U2191,P1024,2,"Perfect gift, very satisfied.",2021-12-13
+R40102,U2445,P1033,5,"Perfect gift, very satisfied.",2021-12-26
+R40103,U2247,P1024,4,Loved it! Highly recommend.,2021-05-13
+R40104,U2175,P1014,5,"Good value, would buy again.",2022-02-27
+R40105,U2114,P1009,3,"Good value, would buy again.",2021-09-02
+R40106,U2332,P1012,3,Battery life could be better.,2023-10-19
+R40107,U2235,P1036,3,Loved it! Highly recommend.,2023-12-10
+R40108,U2459,P1014,2,Excellent quality and fast shipping.,2023-01-15
+R40109,U2340,P1002,3,Color was different than pictured.,2021-07-22
+R40110,U2487,P1021,5,Decent product for the price.,2022-07-10
+R40111,U2283,P1034,5,Decent product for the price.,2021-04-25
+R40112,U2228,P1036,5,Excellent quality and fast shipping.,2022-05-17
+R40113,U2131,P1047,5,Did not meet expectations.,2022-05-17
+R40114,U2116,P1044,2,"Perfect gift, very satisfied.",2021-12-30
+R40115,U2020,P1038,3,"Good value, would buy again.",2024-02-05
+R40116,U2142,P1005,3,Excellent quality and fast shipping.,2021-05-11
+R40117,U2463,P1008,3,"Good value, would buy again.",2021-05-05
+R40118,U2106,P1014,4,Excellent quality and fast shipping.,2024-04-14
+R40119,U2389,P1037,4,"Perfect gift, very satisfied.",2023-08-09
+R40120,U2050,P1034,4,Loved it! Highly recommend.,2022-10-16
+R40121,U2404,P1040,4,Decent product for the price.,2022-02-07
+R40122,U2244,P1007,5,"Perfect gift, very satisfied.",2021-06-20
+R40123,U2243,P1012,5,Decent product for the price.,2024-01-16
+R40124,U2301,P1013,3,"Perfect gift, very satisfied.",2022-09-07
+R40125,U2291,P1000,5,Color was different than pictured.,2021-08-17
+R40126,U2368,P1028,5,Excellent quality and fast shipping.,2023-07-24
+R40127,U2000,P1016,3,Color was different than pictured.,2022-07-09
+R40128,U2252,P1040,4,Did not meet expectations.,2022-11-05
+R40129,U2259,P1030,4,"Good value, would buy again.",2022-09-06
+R40130,U2135,P1034,5,Excellent quality and fast shipping.,2022-11-30
+R40131,U2140,P1043,5,"Good value, would buy again.",2023-06-21
+R40132,U2057,P1048,2,Did not meet expectations.,2023-09-26
+R40133,U2003,P1020,4,"Perfect gift, very satisfied.",2023-10-13
+R40134,U2083,P1011,4,Decent product for the price.,2023-06-04
+R40135,U2344,P1019,4,Decent product for the price.,2023-06-27
+R40136,U2175,P1040,3,Did not meet expectations.,2022-02-01
+R40137,U2398,P1006,5,Excellent quality and fast shipping.,2022-03-13
+R40138,U2157,P1032,5,"Good value, would buy again.",2022-10-18
+R40139,U2392,P1033,5,"Perfect gift, very satisfied.",2021-07-30
+R40140,U2350,P1019,5,Excellent quality and fast shipping.,2024-03-15
+R40141,U2344,P1009,5,Battery life could be better.,2021-11-17
+R40142,U2098,P1049,4,Color was different than pictured.,2021-12-18
+R40143,U2436,P1010,4,Did not meet expectations.,2022-10-29
+R40144,U2489,P1033,3,"Perfect gift, very satisfied.",2023-05-04
+R40145,U2399,P1046,5,"Good value, would buy again.",2022-04-14
+R40146,U2477,P1016,3,"Perfect gift, very satisfied.",2022-09-14
+R40147,U2189,P1009,5,"Good value, would buy again.",2022-11-15
+R40148,U2372,P1022,3,Battery life could be better.,2023-07-11
+R40149,U2157,P1027,2,Color was different than pictured.,2023-05-05
+R40150,U2002,P1048,3,Color was different than pictured.,2021-04-24
+R40151,U2495,P1026,1,Battery life could be better.,2021-10-14
+R40152,U2499,P1029,5,"Good value, would buy again.",2021-02-09
+R40153,U2419,P1045,5,Excellent quality and fast shipping.,2022-03-04
+R40154,U2338,P1045,4,"Good value, would buy again.",2022-08-27
+R40155,U2426,P1023,3,Loved it! Highly recommend.,2022-10-22
+R40156,U2218,P1024,2,Battery life could be better.,2024-02-17
+R40157,U2286,P1047,1,Excellent quality and fast shipping.,2022-03-17
+R40158,U2316,P1032,3,"Perfect gift, very satisfied.",2022-07-16
+R40159,U2054,P1004,5,Excellent quality and fast shipping.,2021-11-25
+R40160,U2166,P1046,3,"Perfect gift, very satisfied.",2023-08-21
+R40161,U2487,P1002,4,Color was different than pictured.,2023-09-25
+R40162,U2127,P1017,2,Color was different than pictured.,2021-05-02
+R40163,U2051,P1003,3,Battery life could be better.,2022-07-20
+R40164,U2275,P1023,4,"Perfect gift, very satisfied.",2022-08-06
+R40165,U2056,P1030,4,Did not meet expectations.,2021-06-01
+R40166,U2166,P1049,3,Color was different than pictured.,2021-11-07
+R40167,U2447,P1009,2,"Good value, would buy again.",2024-03-21
+R40168,U2102,P1035,4,Decent product for the price.,2023-06-17
+R40169,U2125,P1020,3,"Good value, would buy again.",2024-02-15
+R40170,U2271,P1018,3,Loved it! Highly recommend.,2021-10-15
+R40171,U2395,P1049,5,Decent product for the price.,2022-10-05
+R40172,U2490,P1023,4,"Perfect gift, very satisfied.",2022-03-16
+R40173,U2094,P1020,4,"Perfect gift, very satisfied.",2022-04-12
+R40174,U2235,P1023,4,Battery life could be better.,2022-02-12
+R40175,U2346,P1045,4,"Good value, would buy again.",2022-06-07
+R40176,U2309,P1047,4,Loved it! Highly recommend.,2021-10-15
+R40177,U2061,P1041,5,Color was different than pictured.,2023-05-26
+R40178,U2202,P1031,5,Loved it! Highly recommend.,2023-12-19
+R40179,U2030,P1032,3,Battery life could be better.,2021-02-03
+R40180,U2289,P1027,4,Loved it! Highly recommend.,2023-10-30
+R40181,U2447,P1020,4,"Perfect gift, very satisfied.",2022-08-02
+R40182,U2294,P1021,5,Decent product for the price.,2021-06-04
+R40183,U2289,P1005,4,Decent product for the price.,2023-12-26
+R40184,U2081,P1032,4,Decent product for the price.,2024-03-21
+R40185,U2472,P1029,2,Excellent quality and fast shipping.,2021-05-30
+R40186,U2392,P1043,4,Color was different than pictured.,2022-07-22
+R40187,U2238,P1028,2,Did not meet expectations.,2022-11-08
+R40188,U2037,P1011,3,Battery life could be better.,2023-07-19
+R40189,U2270,P1049,2,Color was different than pictured.,2021-02-13
+R40190,U2205,P1036,5,"Good value, would buy again.",2021-01-14
+R40191,U2319,P1024,3,Loved it! Highly recommend.,2021-01-18
+R40192,U2115,P1020,4,Color was different than pictured.,2021-11-05
+R40193,U2132,P1014,5,Battery life could be better.,2023-12-27
+R40194,U2234,P1041,3,Excellent quality and fast shipping.,2024-03-22
+R40195,U2473,P1022,4,Did not meet expectations.,2022-01-22
+R40196,U2395,P1009,4,Excellent quality and fast shipping.,2022-09-24
+R40197,U2092,P1006,1,Loved it! Highly recommend.,2023-12-29
+R40198,U2308,P1002,5,Did not meet expectations.,2024-01-12
+R40199,U2178,P1004,2,Battery life could be better.,2022-10-08
+R40200,U2475,P1014,4,Excellent quality and fast shipping.,2022-02-18
+R40201,U2155,P1010,4,Color was different than pictured.,2022-07-10
+R40202,U2119,P1013,4,Battery life could be better.,2021-02-25
+R40203,U2070,P1028,5,Decent product for the price.,2023-02-08
+R40204,U2013,P1028,3,Excellent quality and fast shipping.,2023-02-19
+R40205,U2025,P1028,1,"Perfect gift, very satisfied.",2023-03-29
+R40206,U2101,P1013,5,Color was different than pictured.,2021-09-13
+R40207,U2047,P1011,4,Decent product for the price.,2021-11-30
+R40208,U2387,P1013,5,Decent product for the price.,2023-09-29
+R40209,U2379,P1038,5,Battery life could be better.,2022-10-11
+R40210,U2212,P1012,5,Excellent quality and fast shipping.,2021-07-05
+R40211,U2409,P1032,4,Battery life could be better.,2023-09-06
+R40212,U2130,P1032,3,Decent product for the price.,2023-07-25
+R40213,U2008,P1000,5,Color was different than pictured.,2023-05-11
+R40214,U2204,P1006,4,Battery life could be better.,2023-01-09
+R40215,U2484,P1019,3,Decent product for the price.,2023-06-09
+R40216,U2484,P1041,5,"Good value, would buy again.",2022-04-15
+R40217,U2359,P1005,5,Color was different than pictured.,2023-08-24
+R40218,U2008,P1017,4,Battery life could be better.,2021-04-03
+R40219,U2072,P1015,2,Did not meet expectations.,2024-03-02
+R40220,U2004,P1008,4,Did not meet expectations.,2021-10-15
+R40221,U2355,P1030,5,Loved it! Highly recommend.,2021-05-06
+R40222,U2305,P1013,5,"Good value, would buy again.",2023-02-01
+R40223,U2316,P1026,3,Did not meet expectations.,2023-05-09
+R40224,U2088,P1011,2,Did not meet expectations.,2022-01-07
+R40225,U2186,P1007,5,Did not meet expectations.,2021-03-03
+R40226,U2254,P1013,4,"Good value, would buy again.",2023-04-07
+R40227,U2320,P1023,4,"Good value, would buy again.",2022-10-20
+R40228,U2014,P1001,5,Battery life could be better.,2021-02-28
+R40229,U2455,P1030,2,Loved it! Highly recommend.,2021-10-23
+R40230,U2467,P1026,4,Loved it! Highly recommend.,2024-01-10
+R40231,U2193,P1048,2,Did not meet expectations.,2021-11-20
+R40232,U2051,P1000,4,Battery life could be better.,2022-04-02
+R40233,U2047,P1026,5,Decent product for the price.,2021-08-19
+R40234,U2495,P1030,4,"Perfect gift, very satisfied.",2023-05-01
+R40235,U2438,P1034,5,"Perfect gift, very satisfied.",2021-10-03
+R40236,U2438,P1038,4,Loved it! Highly recommend.,2022-09-30
+R40237,U2243,P1030,3,"Good value, would buy again.",2021-09-20
+R40238,U2165,P1042,3,Battery life could be better.,2021-07-17
+R40239,U2244,P1031,4,Excellent quality and fast shipping.,2021-09-15
+R40240,U2112,P1032,4,Did not meet expectations.,2021-10-20
+R40241,U2115,P1042,2,Decent product for the price.,2021-07-14
+R40242,U2367,P1025,4,"Good value, would buy again.",2021-08-04
+R40243,U2127,P1014,4,"Good value, would buy again.",2022-01-14
+R40244,U2373,P1042,5,"Good value, would buy again.",2022-11-05
+R40245,U2363,P1029,5,"Good value, would buy again.",2021-09-27
+R40246,U2167,P1027,5,Battery life could be better.,2021-10-25
+R40247,U2296,P1047,1,Loved it! Highly recommend.,2023-02-28
+R40248,U2323,P1003,3,Excellent quality and fast shipping.,2022-01-09
+R40249,U2007,P1009,5,Loved it! Highly recommend.,2022-05-03
+R40250,U2082,P1025,4,Battery life could be better.,2021-01-24
+R40251,U2292,P1030,1,"Perfect gift, very satisfied.",2022-12-06
+R40252,U2096,P1040,5,Color was different than pictured.,2023-07-15
+R40253,U2109,P1029,5,"Good value, would buy again.",2024-01-23
+R40254,U2225,P1007,4,"Good value, would buy again.",2023-11-20
+R40255,U2473,P1021,2,Battery life could be better.,2022-01-17
+R40256,U2130,P1021,5,"Perfect gift, very satisfied.",2024-01-30
+R40257,U2233,P1042,4,Decent product for the price.,2022-12-03
+R40258,U2390,P1033,5,"Good value, would buy again.",2021-05-10
+R40259,U2400,P1023,5,Color was different than pictured.,2021-02-22
+R40260,U2493,P1034,5,Did not meet expectations.,2021-07-13
+R40261,U2116,P1029,4,Decent product for the price.,2021-09-04
+R40262,U2281,P1045,2,"Good value, would buy again.",2021-09-16
+R40263,U2447,P1022,5,"Good value, would buy again.",2023-07-16
+R40264,U2223,P1035,4,Decent product for the price.,2023-10-31
+R40265,U2093,P1025,5,Excellent quality and fast shipping.,2021-10-18
+R40266,U2430,P1043,3,Excellent quality and fast shipping.,2021-02-04
+R40267,U2101,P1046,3,Battery life could be better.,2023-12-13
+R40268,U2307,P1049,5,Did not meet expectations.,2024-02-27
+R40269,U2440,P1033,5,Loved it! Highly recommend.,2023-12-28
+R40270,U2185,P1034,5,Excellent quality and fast shipping.,2023-12-24
+R40271,U2085,P1023,5,Did not meet expectations.,2021-07-25
+R40272,U2348,P1010,4,Excellent quality and fast shipping.,2021-11-08
+R40273,U2276,P1039,5,Color was different than pictured.,2022-02-19
+R40274,U2142,P1003,5,Color was different than pictured.,2022-08-31
+R40275,U2199,P1033,4,Color was different than pictured.,2023-09-03
+R40276,U2239,P1020,4,Did not meet expectations.,2022-09-07
+R40277,U2000,P1004,3,"Good value, would buy again.",2024-02-13
+R40278,U2342,P1019,4,Excellent quality and fast shipping.,2021-05-17
+R40279,U2030,P1048,5,Color was different than pictured.,2021-10-15
+R40280,U2073,P1030,3,Did not meet expectations.,2022-05-12
+R40281,U2200,P1010,3,Color was different than pictured.,2023-03-12
+R40282,U2302,P1012,3,Excellent quality and fast shipping.,2022-12-19
+R40283,U2036,P1014,3,"Good value, would buy again.",2021-10-15
+R40284,U2457,P1025,3,Decent product for the price.,2024-04-14
+R40285,U2483,P1043,4,Did not meet expectations.,2022-02-26
+R40286,U2227,P1009,5,"Good value, would buy again.",2022-11-02
+R40287,U2005,P1040,4,Decent product for the price.,2023-12-03
+R40288,U2159,P1033,3,Decent product for the price.,2023-08-23
+R40289,U2118,P1042,2,"Perfect gift, very satisfied.",2022-09-04
+R40290,U2420,P1007,5,"Perfect gift, very satisfied.",2021-11-11
+R40291,U2036,P1048,4,Battery life could be better.,2022-07-12
+R40292,U2486,P1002,5,Color was different than pictured.,2022-06-08
+R40293,U2057,P1040,5,"Perfect gift, very satisfied.",2023-05-23
+R40294,U2299,P1010,5,"Perfect gift, very satisfied.",2022-08-20
+R40295,U2115,P1033,3,Decent product for the price.,2021-07-01
+R40296,U2374,P1038,5,Battery life could be better.,2022-05-10
+R40297,U2445,P1042,3,"Perfect gift, very satisfied.",2023-06-05
+R40298,U2215,P1003,5,Decent product for the price.,2022-07-28
+R40299,U2431,P1046,4,"Good value, would buy again.",2022-05-31
+R40300,U2327,P1032,3,Battery life could be better.,2023-05-10
+R40301,U2341,P1016,3,Battery life could be better.,2021-06-20
+R40302,U2006,P1006,3,"Perfect gift, very satisfied.",2022-05-13
+R40303,U2299,P1031,5,Excellent quality and fast shipping.,2023-06-08
+R40304,U2340,P1017,3,Decent product for the price.,2023-09-27
+R40305,U2287,P1038,4,Color was different than pictured.,2023-11-29
+R40306,U2445,P1042,3,Color was different than pictured.,2021-03-28
+R40307,U2308,P1006,5,Decent product for the price.,2024-03-24
+R40308,U2048,P1007,5,Excellent quality and fast shipping.,2023-01-09
+R40309,U2297,P1043,5,Color was different than pictured.,2023-03-18
+R40310,U2367,P1047,5,Loved it! Highly recommend.,2022-12-13
+R40311,U2331,P1028,3,"Perfect gift, very satisfied.",2024-03-20
+R40312,U2442,P1033,2,Loved it! Highly recommend.,2023-03-28
+R40313,U2416,P1040,5,Color was different than pictured.,2021-02-22
+R40314,U2110,P1036,4,Did not meet expectations.,2021-02-19
+R40315,U2322,P1021,4,Decent product for the price.,2022-08-22
+R40316,U2471,P1026,1,Loved it! Highly recommend.,2023-07-25
+R40317,U2434,P1016,3,Battery life could be better.,2022-12-06
+R40318,U2180,P1015,1,"Good value, would buy again.",2023-07-03
+R40319,U2401,P1003,5,Battery life could be better.,2023-07-28
+R40320,U2357,P1040,3,"Good value, would buy again.",2021-11-25
+R40321,U2107,P1035,4,Battery life could be better.,2023-04-02
+R40322,U2385,P1022,1,Did not meet expectations.,2023-10-21
+R40323,U2438,P1005,5,Battery life could be better.,2022-12-22
+R40324,U2315,P1034,3,Excellent quality and fast shipping.,2022-10-11
+R40325,U2424,P1019,5,Decent product for the price.,2021-07-05
+R40326,U2327,P1025,5,Battery life could be better.,2023-10-16
+R40327,U2327,P1011,3,Color was different than pictured.,2022-02-19
+R40328,U2135,P1045,5,"Perfect gift, very satisfied.",2022-12-20
+R40329,U2172,P1028,5,Battery life could be better.,2021-11-23
+R40330,U2491,P1010,5,Battery life could be better.,2021-02-02
+R40331,U2057,P1012,5,"Good value, would buy again.",2023-11-03
+R40332,U2358,P1041,3,"Good value, would buy again.",2024-02-21
+R40333,U2275,P1011,4,Color was different than pictured.,2021-06-05
+R40334,U2101,P1005,2,Decent product for the price.,2023-04-09
+R40335,U2436,P1016,2,Did not meet expectations.,2022-11-28
+R40336,U2272,P1022,5,Color was different than pictured.,2021-09-30
+R40337,U2471,P1024,3,Decent product for the price.,2022-08-25
+R40338,U2314,P1036,5,Decent product for the price.,2022-10-26
+R40339,U2115,P1028,5,Loved it! Highly recommend.,2022-05-19
+R40340,U2280,P1009,5,"Good value, would buy again.",2021-02-23
+R40341,U2253,P1014,5,Excellent quality and fast shipping.,2022-05-18
+R40342,U2448,P1014,3,"Perfect gift, very satisfied.",2022-03-19
+R40343,U2074,P1000,1,"Good value, would buy again.",2022-05-15
+R40344,U2493,P1001,4,"Perfect gift, very satisfied.",2023-06-18
+R40345,U2212,P1035,2,Excellent quality and fast shipping.,2023-04-25
+R40346,U2095,P1033,1,Color was different than pictured.,2024-03-24
+R40347,U2454,P1024,4,"Good value, would buy again.",2023-01-16
+R40348,U2411,P1016,5,Color was different than pictured.,2023-01-29
+R40349,U2186,P1015,4,Battery life could be better.,2024-01-12
+R40350,U2182,P1004,3,Did not meet expectations.,2022-10-21
+R40351,U2440,P1044,5,Excellent quality and fast shipping.,2024-01-08
+R40352,U2296,P1008,3,Decent product for the price.,2023-11-06
+R40353,U2362,P1030,1,Battery life could be better.,2021-08-03
+R40354,U2413,P1038,5,Excellent quality and fast shipping.,2022-12-15
+R40355,U2367,P1044,4,Excellent quality and fast shipping.,2023-08-11
+R40356,U2137,P1036,5,Loved it! Highly recommend.,2023-08-01
+R40357,U2316,P1028,1,"Perfect gift, very satisfied.",2023-06-13
+R40358,U2033,P1010,5,Loved it! Highly recommend.,2024-02-21
+R40359,U2229,P1035,4,Loved it! Highly recommend.,2022-12-13
+R40360,U2244,P1045,4,Did not meet expectations.,2021-05-11
+R40361,U2349,P1022,4,Decent product for the price.,2022-07-20
+R40362,U2291,P1016,5,Loved it! Highly recommend.,2023-10-03
+R40363,U2220,P1045,4,Did not meet expectations.,2023-03-23
+R40364,U2110,P1042,4,"Perfect gift, very satisfied.",2022-09-27
+R40365,U2275,P1044,5,"Good value, would buy again.",2022-11-08
+R40366,U2119,P1036,5,Color was different than pictured.,2021-10-23
+R40367,U2392,P1034,4,Battery life could be better.,2021-01-14
+R40368,U2497,P1039,5,Loved it! Highly recommend.,2023-01-04
+R40369,U2300,P1007,4,Decent product for the price.,2021-05-11
+R40370,U2271,P1026,3,Did not meet expectations.,2022-02-03
+R40371,U2127,P1038,4,Did not meet expectations.,2022-01-07
+R40372,U2015,P1041,5,"Perfect gift, very satisfied.",2021-09-02
+R40373,U2169,P1005,5,Decent product for the price.,2023-04-07
+R40374,U2293,P1044,3,Color was different than pictured.,2023-04-15
+R40375,U2195,P1044,4,"Perfect gift, very satisfied.",2021-10-11
+R40376,U2433,P1021,3,Did not meet expectations.,2021-07-16
+R40377,U2159,P1022,5,Did not meet expectations.,2023-06-01
+R40378,U2450,P1016,5,"Perfect gift, very satisfied.",2021-07-05
+R40379,U2094,P1016,4,Color was different than pictured.,2022-02-15
+R40380,U2116,P1022,5,Decent product for the price.,2022-11-27
+R40381,U2231,P1048,5,Decent product for the price.,2023-12-09
+R40382,U2131,P1001,4,Loved it! Highly recommend.,2024-02-15
+R40383,U2030,P1043,2,Battery life could be better.,2021-07-15
+R40384,U2086,P1000,4,Loved it! Highly recommend.,2021-01-10
+R40385,U2167,P1024,5,"Good value, would buy again.",2021-02-26
+R40386,U2409,P1036,5,Battery life could be better.,2021-05-23
+R40387,U2489,P1011,4,Excellent quality and fast shipping.,2023-10-18
+R40388,U2093,P1034,5,Excellent quality and fast shipping.,2022-12-09
+R40389,U2049,P1043,3,Did not meet expectations.,2023-02-06
+R40390,U2293,P1011,4,"Perfect gift, very satisfied.",2021-12-30
+R40391,U2259,P1009,5,"Perfect gift, very satisfied.",2021-03-04
+R40392,U2318,P1002,5,Decent product for the price.,2022-10-01
+R40393,U2478,P1018,4,Decent product for the price.,2022-12-16
+R40394,U2349,P1011,3,Did not meet expectations.,2021-07-24
+R40395,U2254,P1012,3,Did not meet expectations.,2022-11-22
+R40396,U2480,P1029,4,Color was different than pictured.,2023-07-07
+R40397,U2483,P1007,4,Decent product for the price.,2022-11-24
+R40398,U2126,P1023,3,Did not meet expectations.,2022-05-06
+R40399,U2491,P1031,5,Excellent quality and fast shipping.,2023-04-08
+R40400,U2021,P1022,4,Loved it! Highly recommend.,2023-09-11
+R40401,U2415,P1042,5,Decent product for the price.,2023-12-01
+R40402,U2046,P1042,5,Battery life could be better.,2023-12-16
+R40403,U2288,P1036,3,Color was different than pictured.,2024-01-24
+R40404,U2329,P1012,1,"Good value, would buy again.",2022-10-19
+R40405,U2069,P1028,5,Excellent quality and fast shipping.,2022-08-23
+R40406,U2483,P1040,4,Color was different than pictured.,2023-04-08
+R40407,U2222,P1024,5,Decent product for the price.,2023-10-02
+R40408,U2012,P1031,5,Decent product for the price.,2022-10-21
+R40409,U2287,P1030,5,Color was different than pictured.,2022-09-19
+R40410,U2254,P1049,5,"Good value, would buy again.",2021-04-23
+R40411,U2270,P1002,4,Excellent quality and fast shipping.,2021-07-02
+R40412,U2157,P1037,4,Did not meet expectations.,2022-10-05
+R40413,U2378,P1003,4,Loved it! Highly recommend.,2021-04-07
+R40414,U2494,P1019,3,Color was different than pictured.,2022-01-21
+R40415,U2180,P1034,4,Loved it! Highly recommend.,2023-06-08
+R40416,U2378,P1032,3,Did not meet expectations.,2023-11-08
+R40417,U2189,P1043,5,Loved it! Highly recommend.,2022-03-16
+R40418,U2050,P1029,4,Did not meet expectations.,2022-03-30
+R40419,U2364,P1020,4,Decent product for the price.,2022-02-21
+R40420,U2253,P1013,4,Loved it! Highly recommend.,2021-04-03
+R40421,U2472,P1024,2,Excellent quality and fast shipping.,2021-08-27
+R40422,U2473,P1018,1,Loved it! Highly recommend.,2022-05-08
+R40423,U2337,P1021,4,Did not meet expectations.,2023-03-10
+R40424,U2423,P1014,2,Battery life could be better.,2023-04-04
+R40425,U2022,P1009,4,Did not meet expectations.,2022-05-20
+R40426,U2318,P1042,5,"Good value, would buy again.",2023-05-16
+R40427,U2348,P1036,5,"Good value, would buy again.",2022-02-24
+R40428,U2481,P1041,5,"Good value, would buy again.",2023-04-19
+R40429,U2353,P1000,3,Color was different than pictured.,2023-04-28
+R40430,U2193,P1017,5,Excellent quality and fast shipping.,2023-09-27
+R40431,U2129,P1038,5,Loved it! Highly recommend.,2023-03-21
+R40432,U2021,P1044,3,"Perfect gift, very satisfied.",2021-09-21
+R40433,U2339,P1044,5,Excellent quality and fast shipping.,2021-05-25
+R40434,U2326,P1007,3,Decent product for the price.,2021-11-22
+R40435,U2461,P1031,5,Decent product for the price.,2022-01-11
+R40436,U2274,P1020,5,Did not meet expectations.,2022-06-10
+R40437,U2489,P1043,1,Color was different than pictured.,2022-08-07
+R40438,U2274,P1018,5,"Good value, would buy again.",2024-03-13
+R40439,U2133,P1006,4,Decent product for the price.,2023-03-20
+R40440,U2421,P1012,5,Decent product for the price.,2024-02-11
+R40441,U2433,P1031,4,Excellent quality and fast shipping.,2021-09-18
+R40442,U2265,P1002,5,"Perfect gift, very satisfied.",2023-09-08
+R40443,U2055,P1007,2,Excellent quality and fast shipping.,2021-03-19
+R40444,U2426,P1024,3,Did not meet expectations.,2021-06-21
+R40445,U2390,P1044,2,Decent product for the price.,2022-05-11
+R40446,U2223,P1039,5,Battery life could be better.,2023-06-17
+R40447,U2378,P1009,5,"Perfect gift, very satisfied.",2021-03-26
+R40448,U2339,P1032,5,Excellent quality and fast shipping.,2022-03-07
+R40449,U2371,P1020,5,Loved it! Highly recommend.,2024-03-10
+R40450,U2007,P1009,2,Battery life could be better.,2022-05-29
+R40451,U2471,P1011,4,Battery life could be better.,2023-08-05
+R40452,U2102,P1041,2,Loved it! Highly recommend.,2023-03-13
+R40453,U2194,P1009,3,"Good value, would buy again.",2023-11-02
+R40454,U2032,P1014,3,Did not meet expectations.,2022-02-03
+R40455,U2171,P1042,4,"Perfect gift, very satisfied.",2021-02-21
+R40456,U2446,P1028,3,Decent product for the price.,2022-05-19
+R40457,U2308,P1033,2,"Good value, would buy again.",2024-02-15
+R40458,U2082,P1009,3,Battery life could be better.,2021-04-27
+R40459,U2057,P1043,2,Decent product for the price.,2023-04-20
+R40460,U2265,P1034,5,Loved it! Highly recommend.,2021-12-14
+R40461,U2370,P1020,5,Battery life could be better.,2021-03-20
+R40462,U2073,P1006,5,Excellent quality and fast shipping.,2021-01-13
+R40463,U2195,P1000,4,Loved it! Highly recommend.,2023-03-05
+R40464,U2393,P1036,3,Decent product for the price.,2022-04-05
+R40465,U2390,P1040,5,Loved it! Highly recommend.,2024-02-29
+R40466,U2279,P1004,3,Loved it! Highly recommend.,2023-09-03
+R40467,U2479,P1036,3,Color was different than pictured.,2022-08-02
+R40468,U2351,P1039,3,Color was different than pictured.,2023-07-10
+R40469,U2466,P1047,2,Excellent quality and fast shipping.,2023-10-02
+R40470,U2313,P1016,3,Battery life could be better.,2023-07-21
+R40471,U2245,P1009,4,"Perfect gift, very satisfied.",2024-01-04
+R40472,U2450,P1023,5,Excellent quality and fast shipping.,2021-10-23
+R40473,U2146,P1040,2,Did not meet expectations.,2023-03-07
+R40474,U2131,P1010,3,Battery life could be better.,2021-02-12
+R40475,U2221,P1019,5,Did not meet expectations.,2021-03-29
+R40476,U2235,P1026,2,Excellent quality and fast shipping.,2023-04-04
+R40477,U2064,P1040,3,Battery life could be better.,2022-03-03
+R40478,U2482,P1025,5,Color was different than pictured.,2023-05-06
+R40479,U2235,P1046,3,"Perfect gift, very satisfied.",2023-06-29
+R40480,U2487,P1024,2,"Perfect gift, very satisfied.",2023-01-15
+R40481,U2172,P1020,4,Color was different than pictured.,2021-09-30
+R40482,U2370,P1033,3,Excellent quality and fast shipping.,2022-05-19
+R40483,U2111,P1045,4,Excellent quality and fast shipping.,2024-03-10
+R40484,U2099,P1046,5,Battery life could be better.,2023-08-07
+R40485,U2280,P1048,2,Color was different than pictured.,2023-02-07
+R40486,U2329,P1019,4,Excellent quality and fast shipping.,2023-03-16
+R40487,U2072,P1030,4,Decent product for the price.,2024-01-17
+R40488,U2333,P1028,2,"Good value, would buy again.",2023-04-25
+R40489,U2026,P1012,4,Excellent quality and fast shipping.,2022-11-23
+R40490,U2282,P1010,3,Color was different than pictured.,2023-11-26
+R40491,U2221,P1011,4,"Perfect gift, very satisfied.",2021-02-18
+R40492,U2355,P1013,2,Color was different than pictured.,2024-03-08
+R40493,U2341,P1011,4,"Good value, would buy again.",2024-02-28
+R40494,U2393,P1009,3,Color was different than pictured.,2024-03-23
+R40495,U2400,P1012,5,Did not meet expectations.,2023-04-23
+R40496,U2162,P1029,2,Excellent quality and fast shipping.,2021-09-25
+R40497,U2390,P1031,4,Battery life could be better.,2023-12-23
+R40498,U2376,P1040,4,Loved it! Highly recommend.,2021-07-18
+R40499,U2402,P1004,5,Decent product for the price.,2021-02-13
+R40500,U2004,P1003,4,Battery life could be better.,2021-07-04
+R40501,U2160,P1022,5,Excellent quality and fast shipping.,2021-11-05
+R40502,U2490,P1013,5,"Good value, would buy again.",2021-05-16
+R40503,U2185,P1039,5,Battery life could be better.,2024-04-09
+R40504,U2463,P1028,3,"Perfect gift, very satisfied.",2022-11-25
+R40505,U2360,P1011,4,"Good value, would buy again.",2022-09-14
+R40506,U2051,P1035,5,Did not meet expectations.,2021-11-08
+R40507,U2083,P1026,5,Decent product for the price.,2023-12-27
+R40508,U2466,P1039,5,Color was different than pictured.,2021-11-21
+R40509,U2287,P1035,4,"Perfect gift, very satisfied.",2022-07-30
+R40510,U2353,P1015,3,Decent product for the price.,2021-10-28
+R40511,U2465,P1028,4,Decent product for the price.,2021-03-22
+R40512,U2069,P1024,5,"Perfect gift, very satisfied.",2023-02-16
+R40513,U2244,P1010,4,Loved it! Highly recommend.,2024-04-15
+R40514,U2352,P1023,4,"Perfect gift, very satisfied.",2024-04-12
+R40515,U2292,P1011,5,"Perfect gift, very satisfied.",2021-02-10
+R40516,U2496,P1031,4,Battery life could be better.,2022-11-27
+R40517,U2043,P1023,5,Decent product for the price.,2021-12-29
+R40518,U2069,P1039,4,"Good value, would buy again.",2023-03-18
+R40519,U2469,P1009,3,Decent product for the price.,2022-02-08
+R40520,U2492,P1040,4,Battery life could be better.,2022-08-22
+R40521,U2364,P1005,5,Battery life could be better.,2023-10-11
+R40522,U2008,P1039,2,Color was different than pictured.,2021-12-13
+R40523,U2186,P1016,3,Excellent quality and fast shipping.,2023-11-18
+R40524,U2143,P1033,5,Loved it! Highly recommend.,2023-09-30
+R40525,U2163,P1010,3,Loved it! Highly recommend.,2022-05-05
+R40526,U2358,P1019,4,"Good value, would buy again.",2023-07-09
+R40527,U2221,P1021,4,Loved it! Highly recommend.,2022-07-13
+R40528,U2383,P1048,4,"Perfect gift, very satisfied.",2021-06-14
+R40529,U2170,P1035,4,Loved it! Highly recommend.,2021-09-25
+R40530,U2446,P1039,3,Loved it! Highly recommend.,2024-03-20
+R40531,U2009,P1019,4,Color was different than pictured.,2022-02-13
+R40532,U2463,P1030,4,Color was different than pictured.,2023-03-07
+R40533,U2018,P1044,5,"Good value, would buy again.",2023-02-08
+R40534,U2171,P1023,2,Color was different than pictured.,2023-04-14
+R40535,U2362,P1021,4,Did not meet expectations.,2022-12-11
+R40536,U2368,P1016,3,Excellent quality and fast shipping.,2023-09-29
+R40537,U2144,P1017,3,Decent product for the price.,2023-07-11
+R40538,U2470,P1042,3,Decent product for the price.,2022-10-15
+R40539,U2441,P1032,3,Decent product for the price.,2021-02-17
+R40540,U2415,P1008,5,Decent product for the price.,2022-05-13
+R40541,U2038,P1011,3,Battery life could be better.,2021-05-14
+R40542,U2078,P1036,5,Excellent quality and fast shipping.,2021-06-28
+R40543,U2442,P1004,5,Loved it! Highly recommend.,2021-01-28
+R40544,U2377,P1021,4,Decent product for the price.,2021-11-16
+R40545,U2298,P1040,2,"Perfect gift, very satisfied.",2022-11-09
+R40546,U2402,P1042,4,Decent product for the price.,2021-09-07
+R40547,U2028,P1045,5,Did not meet expectations.,2022-02-13
+R40548,U2470,P1047,4,Decent product for the price.,2022-01-16
+R40549,U2046,P1045,2,Decent product for the price.,2021-01-08
+R40550,U2221,P1043,4,Excellent quality and fast shipping.,2022-03-07
+R40551,U2025,P1045,5,Decent product for the price.,2023-03-04
+R40552,U2164,P1040,5,Excellent quality and fast shipping.,2023-09-02
+R40553,U2418,P1012,3,"Perfect gift, very satisfied.",2022-01-17
+R40554,U2240,P1018,5,Loved it! Highly recommend.,2023-06-26
+R40555,U2094,P1032,3,Loved it! Highly recommend.,2021-06-12
+R40556,U2090,P1012,3,"Good value, would buy again.",2021-10-22
+R40557,U2449,P1034,5,Excellent quality and fast shipping.,2021-09-11
+R40558,U2359,P1048,3,Decent product for the price.,2022-01-21
+R40559,U2095,P1020,3,Excellent quality and fast shipping.,2021-11-29
+R40560,U2202,P1040,1,"Good value, would buy again.",2023-04-25
+R40561,U2259,P1040,5,"Good value, would buy again.",2022-03-23
+R40562,U2218,P1016,5,Battery life could be better.,2022-05-09
+R40563,U2271,P1000,4,"Good value, would buy again.",2022-07-31
+R40564,U2386,P1010,5,Decent product for the price.,2021-05-07
+R40565,U2032,P1031,3,Battery life could be better.,2021-05-04
+R40566,U2317,P1048,4,Color was different than pictured.,2021-06-13
+R40567,U2345,P1048,4,"Perfect gift, very satisfied.",2021-01-25
+R40568,U2381,P1043,2,Decent product for the price.,2022-10-15
+R40569,U2301,P1049,4,Battery life could be better.,2021-05-15
+R40570,U2291,P1016,5,Battery life could be better.,2023-07-13
+R40571,U2183,P1047,1,"Perfect gift, very satisfied.",2023-01-29
+R40572,U2255,P1019,3,"Perfect gift, very satisfied.",2022-10-04
+R40573,U2279,P1047,3,Excellent quality and fast shipping.,2022-04-13
+R40574,U2300,P1010,3,Loved it! Highly recommend.,2022-12-24
+R40575,U2209,P1029,5,"Perfect gift, very satisfied.",2022-10-27
+R40576,U2472,P1025,4,"Perfect gift, very satisfied.",2023-08-10
+R40577,U2231,P1009,4,Did not meet expectations.,2023-03-01
+R40578,U2214,P1001,5,Did not meet expectations.,2022-10-11
+R40579,U2195,P1040,3,Did not meet expectations.,2023-03-30
+R40580,U2187,P1000,4,Color was different than pictured.,2021-12-20
+R40581,U2077,P1037,4,Did not meet expectations.,2022-03-21
+R40582,U2048,P1001,4,Color was different than pictured.,2023-08-26
+R40583,U2076,P1017,5,Battery life could be better.,2022-02-10
+R40584,U2011,P1031,5,Color was different than pictured.,2021-11-21
+R40585,U2155,P1035,4,"Good value, would buy again.",2022-04-12
+R40586,U2097,P1031,5,"Perfect gift, very satisfied.",2023-06-06
+R40587,U2222,P1010,3,"Perfect gift, very satisfied.",2021-05-03
+R40588,U2180,P1006,1,Decent product for the price.,2022-10-25
+R40589,U2361,P1030,3,"Good value, would buy again.",2021-10-17
+R40590,U2120,P1033,3,"Perfect gift, very satisfied.",2022-03-20
+R40591,U2213,P1031,4,Loved it! Highly recommend.,2022-09-23
+R40592,U2323,P1010,4,Battery life could be better.,2022-09-29
+R40593,U2350,P1039,5,Color was different than pictured.,2021-09-07
+R40594,U2306,P1008,4,"Good value, would buy again.",2022-11-30
+R40595,U2371,P1023,4,Did not meet expectations.,2023-01-27
+R40596,U2289,P1030,2,Decent product for the price.,2021-02-06
+R40597,U2228,P1023,1,Color was different than pictured.,2022-05-20
+R40598,U2107,P1020,4,Excellent quality and fast shipping.,2022-10-03
+R40599,U2324,P1030,4,"Good value, would buy again.",2024-02-11
+R40600,U2174,P1036,5,Battery life could be better.,2022-02-03
+R40601,U2461,P1008,3,Battery life could be better.,2024-03-18
+R40602,U2497,P1014,1,Excellent quality and fast shipping.,2022-05-26
+R40603,U2250,P1036,4,"Perfect gift, very satisfied.",2021-02-09
+R40604,U2160,P1032,3,Decent product for the price.,2023-02-26
+R40605,U2384,P1009,1,Battery life could be better.,2021-06-16
+R40606,U2270,P1031,5,"Perfect gift, very satisfied.",2022-06-29
+R40607,U2034,P1028,2,Color was different than pictured.,2022-01-31
+R40608,U2405,P1049,4,"Good value, would buy again.",2021-10-21
+R40609,U2186,P1049,3,Loved it! Highly recommend.,2023-08-29
+R40610,U2126,P1014,3,Loved it! Highly recommend.,2022-11-02
+R40611,U2182,P1039,4,"Perfect gift, very satisfied.",2024-02-25
+R40612,U2074,P1017,5,Battery life could be better.,2023-09-20
+R40613,U2160,P1038,4,Excellent quality and fast shipping.,2022-01-21
+R40614,U2490,P1038,5,Decent product for the price.,2022-08-29
+R40615,U2375,P1003,2,Excellent quality and fast shipping.,2023-12-09
+R40616,U2409,P1032,5,"Good value, would buy again.",2022-05-24
+R40617,U2404,P1024,3,Color was different than pictured.,2021-01-23
+R40618,U2152,P1016,5,Excellent quality and fast shipping.,2021-10-23
+R40619,U2151,P1001,4,Loved it! Highly recommend.,2023-05-14
+R40620,U2040,P1023,5,"Perfect gift, very satisfied.",2021-10-30
+R40621,U2228,P1040,4,Color was different than pictured.,2024-02-12
+R40622,U2080,P1038,2,"Perfect gift, very satisfied.",2022-10-06
+R40623,U2055,P1017,1,"Perfect gift, very satisfied.",2022-07-20
+R40624,U2101,P1045,5,"Perfect gift, very satisfied.",2022-08-07
+R40625,U2083,P1037,4,Did not meet expectations.,2022-10-24
+R40626,U2489,P1001,5,Decent product for the price.,2021-04-18
+R40627,U2444,P1020,3,"Perfect gift, very satisfied.",2023-01-26
+R40628,U2072,P1020,3,Color was different than pictured.,2024-02-01
+R40629,U2013,P1040,1,Color was different than pictured.,2022-10-26
+R40630,U2202,P1011,5,Battery life could be better.,2021-03-12
+R40631,U2329,P1018,5,Battery life could be better.,2024-03-04
+R40632,U2387,P1036,5,Loved it! Highly recommend.,2023-11-14
+R40633,U2028,P1046,3,Did not meet expectations.,2023-10-15
+R40634,U2032,P1004,4,Did not meet expectations.,2021-11-07
+R40635,U2052,P1033,5,Did not meet expectations.,2022-04-27
+R40636,U2047,P1048,3,Battery life could be better.,2023-01-02
+R40637,U2173,P1005,5,Color was different than pictured.,2022-12-05
+R40638,U2384,P1004,5,"Perfect gift, very satisfied.",2023-04-01
+R40639,U2279,P1003,5,Color was different than pictured.,2023-03-22
+R40640,U2355,P1009,5,Decent product for the price.,2022-03-01
+R40641,U2229,P1010,3,Decent product for the price.,2022-06-19
+R40642,U2116,P1015,3,Loved it! Highly recommend.,2024-02-17
+R40643,U2012,P1003,5,Excellent quality and fast shipping.,2023-09-08
+R40644,U2021,P1002,1,Excellent quality and fast shipping.,2022-04-22
+R40645,U2486,P1009,5,Did not meet expectations.,2023-10-23
+R40646,U2163,P1020,5,Color was different than pictured.,2023-03-22
+R40647,U2009,P1032,4,"Good value, would buy again.",2023-10-06
+R40648,U2012,P1042,5,Color was different than pictured.,2024-02-01
+R40649,U2034,P1002,3,Excellent quality and fast shipping.,2021-03-15
+R40650,U2106,P1014,3,"Perfect gift, very satisfied.",2021-01-15
+R40651,U2178,P1044,2,Decent product for the price.,2024-04-06
+R40652,U2451,P1023,4,Did not meet expectations.,2023-03-25
+R40653,U2108,P1009,3,Loved it! Highly recommend.,2022-07-31
+R40654,U2136,P1035,3,Battery life could be better.,2023-11-13
+R40655,U2198,P1010,5,Excellent quality and fast shipping.,2022-06-09
+R40656,U2171,P1012,5,Battery life could be better.,2022-06-18
+R40657,U2201,P1007,3,"Good value, would buy again.",2023-07-14
+R40658,U2014,P1028,4,Color was different than pictured.,2022-02-24
+R40659,U2094,P1007,5,Loved it! Highly recommend.,2023-03-05
+R40660,U2411,P1006,2,Excellent quality and fast shipping.,2022-02-14
+R40661,U2388,P1036,2,"Good value, would buy again.",2022-03-15
+R40662,U2453,P1037,3,"Good value, would buy again.",2023-01-10
+R40663,U2237,P1003,4,Excellent quality and fast shipping.,2024-03-06
+R40664,U2455,P1016,3,Excellent quality and fast shipping.,2023-11-13
+R40665,U2012,P1019,5,Loved it! Highly recommend.,2022-03-20
+R40666,U2424,P1011,4,Battery life could be better.,2022-02-27
+R40667,U2255,P1046,4,Color was different than pictured.,2022-11-02
+R40668,U2234,P1025,3,Did not meet expectations.,2023-10-04
+R40669,U2245,P1035,4,"Good value, would buy again.",2022-05-24
+R40670,U2039,P1039,5,Decent product for the price.,2021-01-01
+R40671,U2436,P1001,5,Loved it! Highly recommend.,2021-01-23
+R40672,U2484,P1017,5,Loved it! Highly recommend.,2022-09-14
+R40673,U2227,P1024,4,Did not meet expectations.,2021-07-19
+R40674,U2027,P1023,5,Excellent quality and fast shipping.,2022-01-26
+R40675,U2497,P1027,5,Battery life could be better.,2021-06-05
+R40676,U2143,P1026,5,Loved it! Highly recommend.,2022-09-02
+R40677,U2394,P1002,2,Decent product for the price.,2022-09-11
+R40678,U2072,P1016,1,"Perfect gift, very satisfied.",2022-02-24
+R40679,U2061,P1040,3,Loved it! Highly recommend.,2023-09-03
+R40680,U2089,P1000,5,Decent product for the price.,2021-06-26
+R40681,U2371,P1015,4,"Perfect gift, very satisfied.",2024-04-02
+R40682,U2355,P1035,4,"Good value, would buy again.",2022-07-08
+R40683,U2011,P1044,5,"Perfect gift, very satisfied.",2021-05-10
+R40684,U2374,P1044,5,Did not meet expectations.,2022-03-18
+R40685,U2033,P1025,5,Color was different than pictured.,2021-03-03
+R40686,U2019,P1031,3,Color was different than pictured.,2023-08-12
+R40687,U2211,P1011,5,Loved it! Highly recommend.,2024-03-27
+R40688,U2459,P1002,3,Decent product for the price.,2022-07-30
+R40689,U2363,P1018,3,"Perfect gift, very satisfied.",2022-02-20
+R40690,U2410,P1017,3,Loved it! Highly recommend.,2022-07-11
+R40691,U2493,P1012,3,Excellent quality and fast shipping.,2023-07-07
+R40692,U2414,P1000,4,Loved it! Highly recommend.,2024-02-28
+R40693,U2427,P1027,5,"Perfect gift, very satisfied.",2022-04-20
+R40694,U2366,P1047,2,Loved it! Highly recommend.,2022-08-10
+R40695,U2186,P1005,5,Battery life could be better.,2023-07-24
+R40696,U2420,P1030,4,Did not meet expectations.,2023-02-04
+R40697,U2337,P1023,3,Did not meet expectations.,2022-10-19
+R40698,U2376,P1040,4,Battery life could be better.,2023-04-14
+R40699,U2089,P1037,3,Color was different than pictured.,2023-02-02
+R40700,U2239,P1022,4,"Good value, would buy again.",2021-10-30
+R40701,U2416,P1043,4,"Perfect gift, very satisfied.",2024-01-16
+R40702,U2208,P1023,3,Color was different than pictured.,2021-06-27
+R40703,U2308,P1016,2,Did not meet expectations.,2022-11-13
+R40704,U2473,P1022,4,"Perfect gift, very satisfied.",2023-07-13
+R40705,U2385,P1034,5,Did not meet expectations.,2021-03-29
+R40706,U2175,P1032,3,Did not meet expectations.,2022-12-01
+R40707,U2276,P1040,5,Did not meet expectations.,2024-03-20
+R40708,U2071,P1013,5,Color was different than pictured.,2021-06-17
+R40709,U2421,P1026,5,Decent product for the price.,2023-10-24
+R40710,U2278,P1002,5,Decent product for the price.,2024-03-24
+R40711,U2002,P1016,4,Did not meet expectations.,2022-04-10
+R40712,U2350,P1045,5,Battery life could be better.,2023-09-29
+R40713,U2059,P1020,5,Battery life could be better.,2024-01-29
+R40714,U2479,P1025,4,Color was different than pictured.,2022-03-25
+R40715,U2295,P1022,3,Color was different than pictured.,2021-08-06
+R40716,U2115,P1040,1,"Perfect gift, very satisfied.",2021-11-15
+R40717,U2427,P1044,5,Excellent quality and fast shipping.,2021-01-02
+R40718,U2457,P1032,5,Decent product for the price.,2023-10-12
+R40719,U2073,P1004,2,"Good value, would buy again.",2022-05-11
+R40720,U2386,P1025,4,"Good value, would buy again.",2022-03-05
+R40721,U2277,P1040,4,Decent product for the price.,2022-01-27
+R40722,U2012,P1001,2,Loved it! Highly recommend.,2022-08-29
+R40723,U2061,P1013,5,Did not meet expectations.,2021-05-27
+R40724,U2034,P1016,3,"Perfect gift, very satisfied.",2021-09-01
+R40725,U2216,P1022,2,Color was different than pictured.,2021-01-22
+R40726,U2357,P1038,4,"Good value, would buy again.",2022-12-04
+R40727,U2198,P1023,5,Excellent quality and fast shipping.,2022-09-15
+R40728,U2219,P1039,1,"Perfect gift, very satisfied.",2021-03-27
+R40729,U2347,P1031,5,Loved it! Highly recommend.,2023-10-21
+R40730,U2163,P1022,4,Loved it! Highly recommend.,2022-06-08
+R40731,U2358,P1030,2,Color was different than pictured.,2024-01-09
+R40732,U2394,P1006,3,Color was different than pictured.,2022-12-20
+R40733,U2485,P1043,4,"Perfect gift, very satisfied.",2021-02-25
+R40734,U2194,P1002,3,"Perfect gift, very satisfied.",2021-06-27
+R40735,U2243,P1016,5,Decent product for the price.,2021-06-19
+R40736,U2125,P1046,5,Decent product for the price.,2023-07-21
+R40737,U2194,P1047,5,Battery life could be better.,2022-05-10
+R40738,U2309,P1030,3,Loved it! Highly recommend.,2022-10-24
+R40739,U2158,P1035,5,"Perfect gift, very satisfied.",2022-03-20
+R40740,U2314,P1026,4,Decent product for the price.,2021-01-22
+R40741,U2350,P1008,3,Loved it! Highly recommend.,2023-11-03
+R40742,U2227,P1004,2,Did not meet expectations.,2023-08-07
+R40743,U2140,P1044,2,Color was different than pictured.,2024-01-03
+R40744,U2334,P1046,5,Loved it! Highly recommend.,2022-06-03
+R40745,U2299,P1007,4,"Perfect gift, very satisfied.",2021-12-23
+R40746,U2461,P1028,3,"Good value, would buy again.",2021-11-30
+R40747,U2020,P1018,4,Battery life could be better.,2023-05-24
+R40748,U2056,P1043,3,Did not meet expectations.,2021-06-07
+R40749,U2101,P1030,4,"Perfect gift, very satisfied.",2022-05-26
+R40750,U2002,P1024,4,Did not meet expectations.,2023-02-11
+R40751,U2022,P1019,5,Did not meet expectations.,2022-04-03
+R40752,U2174,P1043,5,"Perfect gift, very satisfied.",2022-04-14
+R40753,U2365,P1028,4,Decent product for the price.,2021-07-27
+R40754,U2084,P1008,4,Did not meet expectations.,2024-02-27
+R40755,U2012,P1028,4,"Perfect gift, very satisfied.",2023-01-21
+R40756,U2406,P1044,5,Color was different than pictured.,2021-02-12
+R40757,U2362,P1033,3,Battery life could be better.,2024-01-19
+R40758,U2054,P1026,3,"Perfect gift, very satisfied.",2021-03-10
+R40759,U2142,P1027,2,Color was different than pictured.,2021-05-18
+R40760,U2033,P1005,4,"Good value, would buy again.",2023-01-03
+R40761,U2243,P1025,4,Excellent quality and fast shipping.,2021-10-09
+R40762,U2061,P1001,5,Did not meet expectations.,2021-06-26
+R40763,U2292,P1011,3,Excellent quality and fast shipping.,2023-07-03
+R40764,U2337,P1034,4,Battery life could be better.,2024-02-16
+R40765,U2134,P1030,5,Decent product for the price.,2022-01-15
+R40766,U2298,P1026,5,Decent product for the price.,2024-02-21
+R40767,U2020,P1014,4,Excellent quality and fast shipping.,2021-10-29
+R40768,U2153,P1008,4,Color was different than pictured.,2021-01-23
+R40769,U2190,P1003,3,Loved it! Highly recommend.,2021-08-19
+R40770,U2268,P1042,5,"Good value, would buy again.",2024-04-14
+R40771,U2271,P1000,2,"Good value, would buy again.",2021-10-08
+R40772,U2163,P1015,5,"Perfect gift, very satisfied.",2022-03-14
+R40773,U2096,P1042,5,"Perfect gift, very satisfied.",2023-09-07
+R40774,U2245,P1013,4,Decent product for the price.,2021-12-20
+R40775,U2198,P1035,1,Decent product for the price.,2021-10-27
+R40776,U2341,P1008,4,Did not meet expectations.,2021-05-20
+R40777,U2244,P1032,4,Decent product for the price.,2024-03-05
+R40778,U2084,P1015,3,Color was different than pictured.,2023-01-11
+R40779,U2480,P1014,5,"Good value, would buy again.",2023-04-13
+R40780,U2030,P1048,5,Color was different than pictured.,2021-03-29
+R40781,U2445,P1020,4,Color was different than pictured.,2021-02-26
+R40782,U2098,P1042,5,Battery life could be better.,2023-03-12
+R40783,U2230,P1038,2,Excellent quality and fast shipping.,2021-09-18
+R40784,U2245,P1039,4,Color was different than pictured.,2021-11-19
+R40785,U2123,P1038,2,"Good value, would buy again.",2023-10-16
+R40786,U2395,P1004,4,Color was different than pictured.,2021-03-05
+R40787,U2213,P1004,5,Decent product for the price.,2021-10-26
+R40788,U2395,P1041,5,Loved it! Highly recommend.,2023-01-27
+R40789,U2142,P1025,2,"Good value, would buy again.",2023-08-10
+R40790,U2332,P1021,4,"Good value, would buy again.",2024-01-02
+R40791,U2309,P1020,4,"Good value, would buy again.",2023-08-21
+R40792,U2261,P1031,4,Color was different than pictured.,2024-02-22
+R40793,U2472,P1043,5,Did not meet expectations.,2023-08-20
+R40794,U2172,P1005,5,"Perfect gift, very satisfied.",2022-12-03
+R40795,U2272,P1033,4,Decent product for the price.,2022-05-31
+R40796,U2322,P1017,4,"Good value, would buy again.",2022-08-15
+R40797,U2304,P1032,3,Excellent quality and fast shipping.,2022-10-04
+R40798,U2474,P1020,2,Excellent quality and fast shipping.,2024-03-05
+R40799,U2097,P1022,4,"Good value, would buy again.",2022-01-28
+R40800,U2422,P1021,4,Color was different than pictured.,2022-07-25
+R40801,U2135,P1038,5,Color was different than pictured.,2022-01-21
+R40802,U2393,P1039,5,Did not meet expectations.,2022-08-28
+R40803,U2097,P1043,2,Battery life could be better.,2024-01-17
+R40804,U2283,P1020,4,Excellent quality and fast shipping.,2023-08-06
+R40805,U2297,P1033,3,Did not meet expectations.,2021-08-29
+R40806,U2370,P1046,3,"Good value, would buy again.",2022-05-21
+R40807,U2105,P1038,5,Battery life could be better.,2022-01-10
+R40808,U2454,P1041,1,"Perfect gift, very satisfied.",2023-02-07
+R40809,U2125,P1025,4,"Perfect gift, very satisfied.",2022-07-09
+R40810,U2477,P1036,3,"Perfect gift, very satisfied.",2024-01-06
+R40811,U2174,P1009,5,"Good value, would buy again.",2021-05-28
+R40812,U2129,P1007,4,Color was different than pictured.,2024-02-02
+R40813,U2201,P1000,3,Decent product for the price.,2022-01-22
+R40814,U2415,P1016,4,"Perfect gift, very satisfied.",2023-07-21
+R40815,U2478,P1035,5,"Good value, would buy again.",2023-11-13
+R40816,U2290,P1026,5,Excellent quality and fast shipping.,2022-06-29
+R40817,U2026,P1027,3,"Perfect gift, very satisfied.",2021-08-10
+R40818,U2243,P1027,5,Color was different than pictured.,2022-10-04
+R40819,U2061,P1008,5,Did not meet expectations.,2021-09-09
+R40820,U2185,P1048,5,Loved it! Highly recommend.,2021-03-26
+R40821,U2433,P1004,4,"Good value, would buy again.",2021-08-09
+R40822,U2280,P1034,4,"Good value, would buy again.",2021-09-18
+R40823,U2401,P1006,4,Color was different than pictured.,2022-02-24
+R40824,U2020,P1042,5,Loved it! Highly recommend.,2021-01-21
+R40825,U2057,P1021,4,"Good value, would buy again.",2022-08-06
+R40826,U2220,P1015,5,Excellent quality and fast shipping.,2022-03-28
+R40827,U2316,P1038,4,"Good value, would buy again.",2024-02-06
+R40828,U2181,P1015,5,Did not meet expectations.,2021-02-17
+R40829,U2283,P1037,5,Battery life could be better.,2022-03-27
+R40830,U2087,P1024,2,Excellent quality and fast shipping.,2024-01-15
+R40831,U2315,P1001,5,Did not meet expectations.,2021-07-06
+R40832,U2292,P1047,4,"Good value, would buy again.",2023-09-23
+R40833,U2063,P1006,5,Excellent quality and fast shipping.,2023-04-13
+R40834,U2113,P1015,4,"Perfect gift, very satisfied.",2021-12-06
+R40835,U2456,P1011,4,Excellent quality and fast shipping.,2022-07-27
+R40836,U2054,P1000,5,Excellent quality and fast shipping.,2022-09-24
+R40837,U2222,P1037,3,Color was different than pictured.,2023-07-03
+R40838,U2109,P1014,5,Decent product for the price.,2021-06-17
+R40839,U2209,P1045,4,"Perfect gift, very satisfied.",2023-06-26
+R40840,U2076,P1047,4,Color was different than pictured.,2023-02-18
+R40841,U2011,P1034,3,"Good value, would buy again.",2022-02-25
+R40842,U2451,P1043,4,"Perfect gift, very satisfied.",2023-06-14
+R40843,U2404,P1033,3,Battery life could be better.,2022-10-22
+R40844,U2010,P1031,1,Color was different than pictured.,2023-06-25
+R40845,U2310,P1013,3,Battery life could be better.,2021-10-23
+R40846,U2360,P1004,1,Color was different than pictured.,2021-12-11
+R40847,U2403,P1025,5,Excellent quality and fast shipping.,2022-03-23
+R40848,U2160,P1022,5,Color was different than pictured.,2022-07-16
+R40849,U2127,P1045,4,"Good value, would buy again.",2022-04-18
+R40850,U2194,P1038,5,"Perfect gift, very satisfied.",2021-02-19
+R40851,U2351,P1036,3,Excellent quality and fast shipping.,2021-05-13
+R40852,U2231,P1045,5,Loved it! Highly recommend.,2023-03-08
+R40853,U2292,P1022,5,Battery life could be better.,2023-02-20
+R40854,U2010,P1031,5,Color was different than pictured.,2023-07-02
+R40855,U2465,P1027,4,Decent product for the price.,2023-06-15
+R40856,U2130,P1022,5,Excellent quality and fast shipping.,2022-07-06
+R40857,U2187,P1016,3,"Perfect gift, very satisfied.",2021-11-20
+R40858,U2086,P1014,5,Excellent quality and fast shipping.,2021-03-16
+R40859,U2195,P1023,1,Loved it! Highly recommend.,2022-04-14
+R40860,U2046,P1045,4,Did not meet expectations.,2021-07-09
+R40861,U2315,P1044,5,Loved it! Highly recommend.,2022-05-28
+R40862,U2040,P1033,5,"Good value, would buy again.",2023-07-17
+R40863,U2076,P1018,2,Did not meet expectations.,2023-06-12
+R40864,U2142,P1011,5,Excellent quality and fast shipping.,2023-04-19
+R40865,U2159,P1010,3,Decent product for the price.,2022-04-20
+R40866,U2446,P1005,4,Loved it! Highly recommend.,2024-03-18
+R40867,U2335,P1047,3,Did not meet expectations.,2022-08-14
+R40868,U2280,P1030,3,Color was different than pictured.,2021-12-10
+R40869,U2120,P1001,4,Excellent quality and fast shipping.,2021-06-07
+R40870,U2034,P1049,4,Decent product for the price.,2022-07-06
+R40871,U2418,P1011,3,Decent product for the price.,2023-08-06
+R40872,U2283,P1048,3,Battery life could be better.,2022-01-02
+R40873,U2078,P1034,4,Did not meet expectations.,2022-05-19
+R40874,U2402,P1000,5,Battery life could be better.,2021-12-18
+R40875,U2392,P1017,5,Loved it! Highly recommend.,2023-10-23
+R40876,U2258,P1003,2,Color was different than pictured.,2021-10-04
+R40877,U2085,P1003,4,"Perfect gift, very satisfied.",2021-11-16
+R40878,U2433,P1008,2,Excellent quality and fast shipping.,2023-01-23
+R40879,U2293,P1017,1,"Perfect gift, very satisfied.",2022-05-19
+R40880,U2232,P1011,5,Decent product for the price.,2022-05-24
+R40881,U2082,P1040,4,Loved it! Highly recommend.,2021-05-18
+R40882,U2193,P1008,3,Loved it! Highly recommend.,2022-08-12
+R40883,U2235,P1033,3,"Perfect gift, very satisfied.",2023-03-20
+R40884,U2281,P1034,1,Color was different than pictured.,2023-12-12
+R40885,U2238,P1041,5,Battery life could be better.,2024-03-28
+R40886,U2367,P1047,5,Color was different than pictured.,2022-05-30
+R40887,U2268,P1026,2,Did not meet expectations.,2023-10-28
+R40888,U2439,P1031,3,Did not meet expectations.,2021-03-16
+R40889,U2105,P1004,5,Battery life could be better.,2022-09-04
+R40890,U2059,P1038,5,Color was different than pictured.,2023-02-23
+R40891,U2192,P1019,4,Battery life could be better.,2021-02-18
+R40892,U2161,P1031,2,Excellent quality and fast shipping.,2021-02-02
+R40893,U2110,P1027,1,Did not meet expectations.,2023-07-11
+R40894,U2442,P1037,4,Did not meet expectations.,2022-09-11
+R40895,U2202,P1015,4,Did not meet expectations.,2021-02-03
+R40896,U2461,P1014,1,"Perfect gift, very satisfied.",2022-06-02
+R40897,U2249,P1025,4,"Perfect gift, very satisfied.",2023-08-11
+R40898,U2190,P1013,1,"Perfect gift, very satisfied.",2021-09-25
+R40899,U2212,P1003,5,Excellent quality and fast shipping.,2021-10-26
+R40900,U2459,P1040,3,Decent product for the price.,2022-08-29
+R40901,U2191,P1003,1,Battery life could be better.,2023-08-11
+R40902,U2465,P1024,4,Color was different than pictured.,2021-06-09
+R40903,U2306,P1018,4,Battery life could be better.,2023-11-16
+R40904,U2282,P1030,5,Loved it! Highly recommend.,2023-09-09
+R40905,U2034,P1022,4,Battery life could be better.,2022-02-01
+R40906,U2158,P1032,3,Did not meet expectations.,2021-01-23
+R40907,U2051,P1009,5,"Good value, would buy again.",2021-05-03
+R40908,U2012,P1032,3,Excellent quality and fast shipping.,2023-12-04
+R40909,U2190,P1001,5,"Perfect gift, very satisfied.",2023-04-07
+R40910,U2171,P1039,4,"Perfect gift, very satisfied.",2022-12-12
+R40911,U2318,P1020,4,"Good value, would buy again.",2023-01-24
+R40912,U2026,P1033,2,Decent product for the price.,2023-06-17
+R40913,U2388,P1031,4,Color was different than pictured.,2023-11-19
+R40914,U2018,P1042,5,Decent product for the price.,2021-11-11
+R40915,U2477,P1024,5,Battery life could be better.,2023-06-20
+R40916,U2374,P1046,3,"Good value, would buy again.",2021-10-22
+R40917,U2072,P1048,3,Excellent quality and fast shipping.,2021-07-10
+R40918,U2315,P1024,5,"Good value, would buy again.",2023-03-19
+R40919,U2112,P1002,5,Loved it! Highly recommend.,2022-09-13
+R40920,U2006,P1008,2,Excellent quality and fast shipping.,2023-05-07
+R40921,U2291,P1012,4,Color was different than pictured.,2021-11-07
+R40922,U2218,P1035,3,"Good value, would buy again.",2022-03-08
+R40923,U2000,P1004,5,Did not meet expectations.,2021-03-18
+R40924,U2135,P1046,2,"Perfect gift, very satisfied.",2021-05-16
+R40925,U2112,P1029,3,Did not meet expectations.,2023-10-08
+R40926,U2058,P1005,5,"Perfect gift, very satisfied.",2022-12-03
+R40927,U2315,P1046,2,Battery life could be better.,2023-08-19
+R40928,U2489,P1016,4,Battery life could be better.,2022-10-31
+R40929,U2269,P1009,4,"Good value, would buy again.",2022-05-18
+R40930,U2115,P1001,3,Color was different than pictured.,2023-09-17
+R40931,U2139,P1021,4,"Good value, would buy again.",2023-10-19
+R40932,U2498,P1046,4,Color was different than pictured.,2021-04-16
+R40933,U2487,P1037,3,"Good value, would buy again.",2022-06-12
+R40934,U2054,P1009,4,Excellent quality and fast shipping.,2022-03-25
+R40935,U2450,P1015,5,"Perfect gift, very satisfied.",2021-11-10
+R40936,U2474,P1006,5,Battery life could be better.,2023-04-26
+R40937,U2380,P1025,3,Color was different than pictured.,2024-03-06
+R40938,U2169,P1019,2,Decent product for the price.,2022-05-12
+R40939,U2083,P1039,3,"Perfect gift, very satisfied.",2021-05-16
+R40940,U2396,P1020,4,Loved it! Highly recommend.,2023-06-12
+R40941,U2207,P1027,4,Did not meet expectations.,2023-04-29
+R40942,U2242,P1001,5,Battery life could be better.,2023-01-29
+R40943,U2060,P1019,2,Excellent quality and fast shipping.,2023-09-24
+R40944,U2450,P1031,1,Color was different than pictured.,2022-03-15
+R40945,U2207,P1027,4,Excellent quality and fast shipping.,2022-08-10
+R40946,U2124,P1039,5,Did not meet expectations.,2022-11-20
+R40947,U2081,P1038,3,Battery life could be better.,2023-02-11
+R40948,U2436,P1005,4,Decent product for the price.,2021-06-18
+R40949,U2042,P1047,3,Loved it! Highly recommend.,2021-11-04
+R40950,U2276,P1027,5,"Perfect gift, very satisfied.",2021-07-09
+R40951,U2478,P1044,5,Did not meet expectations.,2021-04-16
+R40952,U2001,P1030,3,Did not meet expectations.,2021-03-08
+R40953,U2068,P1018,3,Battery life could be better.,2023-01-02
+R40954,U2341,P1036,4,Decent product for the price.,2021-03-24
+R40955,U2084,P1019,3,Battery life could be better.,2021-07-24
+R40956,U2019,P1037,5,Decent product for the price.,2021-03-22
+R40957,U2314,P1000,5,Excellent quality and fast shipping.,2021-12-15
+R40958,U2459,P1025,5,"Perfect gift, very satisfied.",2021-08-09
+R40959,U2136,P1037,5,"Good value, would buy again.",2023-12-14
+R40960,U2036,P1039,4,"Good value, would buy again.",2021-10-11
+R40961,U2033,P1029,3,"Good value, would buy again.",2021-11-19
+R40962,U2329,P1049,5,Decent product for the price.,2023-10-14
+R40963,U2310,P1014,4,"Good value, would buy again.",2021-03-07
+R40964,U2201,P1021,5,Did not meet expectations.,2023-08-27
+R40965,U2414,P1028,3,Battery life could be better.,2023-11-09
+R40966,U2156,P1018,2,Color was different than pictured.,2023-05-07
+R40967,U2413,P1015,5,"Good value, would buy again.",2022-10-31
+R40968,U2107,P1015,3,"Perfect gift, very satisfied.",2021-11-01
+R40969,U2360,P1009,5,Loved it! Highly recommend.,2021-06-12
+R40970,U2030,P1037,5,Decent product for the price.,2021-10-30
+R40971,U2055,P1028,5,Did not meet expectations.,2021-11-02
+R40972,U2370,P1004,5,"Good value, would buy again.",2022-11-13
+R40973,U2352,P1020,4,Excellent quality and fast shipping.,2023-09-14
+R40974,U2222,P1026,5,Decent product for the price.,2024-02-05
+R40975,U2373,P1037,3,"Good value, would buy again.",2022-03-06
+R40976,U2458,P1030,4,Loved it! Highly recommend.,2023-01-16
+R40977,U2080,P1025,4,Excellent quality and fast shipping.,2022-12-08
+R40978,U2033,P1003,4,Loved it! Highly recommend.,2022-06-01
+R40979,U2199,P1011,4,"Perfect gift, very satisfied.",2023-08-08
+R40980,U2337,P1025,3,Battery life could be better.,2023-07-10
+R40981,U2068,P1020,4,Color was different than pictured.,2022-10-07
+R40982,U2490,P1048,5,Did not meet expectations.,2021-01-16
+R40983,U2445,P1010,3,"Good value, would buy again.",2023-05-02
+R40984,U2047,P1031,5,Battery life could be better.,2021-10-31
+R40985,U2021,P1008,5,Excellent quality and fast shipping.,2023-11-17
+R40986,U2309,P1031,5,"Good value, would buy again.",2022-02-19
+R40987,U2369,P1011,4,Color was different than pictured.,2021-03-20
+R40988,U2394,P1000,5,Battery life could be better.,2022-12-04
+R40989,U2409,P1039,1,Battery life could be better.,2022-11-22
+R40990,U2001,P1006,5,"Perfect gift, very satisfied.",2023-10-24
+R40991,U2103,P1013,1,Did not meet expectations.,2022-11-12
+R40992,U2348,P1042,5,"Good value, would buy again.",2023-12-24
+R40993,U2200,P1033,5,Excellent quality and fast shipping.,2023-06-10
+R40994,U2394,P1046,3,Loved it! Highly recommend.,2023-07-21
+R40995,U2493,P1046,3,"Good value, would buy again.",2024-01-09
+R40996,U2386,P1029,5,Loved it! Highly recommend.,2022-08-06
+R40997,U2170,P1001,3,Color was different than pictured.,2021-05-09
+R40998,U2242,P1026,5,"Perfect gift, very satisfied.",2024-03-17
+R40999,U2118,P1020,2,Excellent quality and fast shipping.,2023-07-10
