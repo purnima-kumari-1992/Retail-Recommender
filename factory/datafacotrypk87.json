@@ -1,0 +1,9 @@
+{
+	"name": "datafacotrypk87",
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "2e374e51-6f42-416c-b543-eab2deabb18a",
+		"tenantId": "5a321213-4335-4579-adf3-7ebae4d9eec9"
+	}
+}

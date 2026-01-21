@@ -1,0 +1,7 @@
+{
+	"name": "OnpremintegrationRuntime1",
+	"properties": {
+		"type": "SelfHosted",
+		"description": "to connect with private networks in vpc"
+	}
+}
