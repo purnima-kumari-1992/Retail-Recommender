@@ -1,0 +1,12 @@
+{
+	"name": "AzureDatabricksDeltaLake1",
+	"properties": {
+		"annotations": [],
+		"type": "AzureDatabricksDeltaLake",
+		"typeProperties": {
+			"domain": "https://adb-7405610637165339.19.azuredatabricks.net",
+			"clusterId": "0121-065330-cbmx2k5u",
+			"workspaceResourceId": "/subscriptions/f6ad380c-cf7f-4430-bf07-27c60660aa1c/resourceGroups/resource-group-pk/providers/Microsoft.Databricks/workspaces/databricksworkspacepk87"
+		}
+	}
+}
